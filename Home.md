@@ -1,5 +1,5 @@
 General Instructions:
-- Deadline: 4 days from the date of receiving the test
+- Deadline: ***4 days*** from the date of receiving the test
 - Source code should be uploaded to github
 - App should be deployed in heroku or similar platforms
 
