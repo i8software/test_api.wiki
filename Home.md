@@ -1,6 +1,7 @@
-Welcome page for test details:
-general instructions and details go here
+General Instructions:
+- Deadline: 4 days from the date of receiving the test
+- Source code should be uploaded to github
+- App should be deployed in heroku or similar platforms
 
 Language/Frameworks:
-details specific to a particular framework goes here.
 - [ReactJS](https://github.com/i8software/test_api/wiki/ReactJS)
