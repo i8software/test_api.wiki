@@ -8,4 +8,5 @@ Intermediate/Senior Role:
 - Load Geocaches in a map
 - Implement CRUD for Geocaches
 - Connect to the Geocache websocket channel
-- Either tests or documentation should be written
+- Write tests for everything
+- Use redux sagas
